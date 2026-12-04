@@ -1,0 +1,16 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# Runtime generated audio outputs (keep sample prompts & default lexicon)
+storage/outputs/*
+!storage/outputs/.gitkeep
+
+# Local Piper binaries & voice models
+storage/piper/
+*.tsbuildinfo

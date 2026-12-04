@@ -1,0 +1,13 @@
+{
+  "name": "persian-tts-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Persian TTS Studio with Emotion, Speaking Structure & Pronunciation Control (NestJS + React + Pocket-TTS Farsi v2 + Piper ONNX)",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build && npm --prefix apps/api run build",
+    "start": "npm --prefix apps/api run start"
+  }
+}
