@@ -11,6 +11,5 @@ __pycache__/
 storage/outputs/*
 !storage/outputs/.gitkeep
 
-# Local Piper binaries & voice models
-storage/piper/
+# TypeScript incremental build info
 *.tsbuildinfo
